@@ -1,15 +1,15 @@
 import type { Metadata } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Outfit } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { AuthProvider } from '@/lib/auth-context'
 import './globals.css'
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+const outfit = Outfit({ subsets: ['latin'] })
+
 
 export const metadata: Metadata = {
-  title: 'Studybase Pro - Education ERP/LMS/CRM Platform',
-  description: 'Comprehensive education management platform with ERP, LMS, and CRM modules',
+  title: 'CampusOrbit - Complete Education ERP/LMS/CRM Platform',
+  description: 'CampusOrbit — Comprehensive education management platform with ERP, LMS, and CRM modules',
   generator: 'v0.app',
   viewport: {
     width: 'device-width',
@@ -41,8 +41,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="dark">
-      <body className="font-sans antialiased">
+    <html lang="en">
+      <body className={`${outfit.className} antialiased`}>
         <AuthProvider>
           {children}
         </AuthProvider>

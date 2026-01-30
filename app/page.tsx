@@ -22,12 +22,17 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between">
             <div className="flex items-center gap-2 font-bold text-2xl">
-              <Zap className="h-7 w-7 text-primary" />
-              <span>Studybase Pro</span>
+              <GraduationCap className="h-7 w-7 text-primary" />
+              <span>CampusOrbit</span>
             </div>
-            <Link href="/dashboard">
-              <Button>Launch Dashboard</Button>
-            </Link>
+            <div className="flex items-center gap-3">
+              <Link href="/pricing">
+                <Button variant="outline">Pricing</Button>
+              </Link>
+              <Link href="/dashboard">
+                <Button>Launch Dashboard</Button>
+              </Link>
+            </div>
           </div>
         </div>
       </nav>
@@ -45,7 +50,9 @@ export default function LandingPage() {
             <Link href="/dashboard">
               <Button size="lg">Get Started</Button>
             </Link>
-            <Button variant="outline" size="lg">Watch Demo</Button>
+            <Link href="/pricing">
+              <Button variant="outline" size="lg">View Pricing</Button>
+            </Link>
           </div>
         </div>
 
@@ -255,7 +262,7 @@ export default function LandingPage() {
         <div className="bg-card border border-primary rounded-lg p-12 text-center">
           <h2 className="text-4xl font-bold mb-4">Ready to Transform Your Institution?</h2>
           <p className="text-muted-foreground mb-8">
-            Join thousands of institutions using Studybase Pro to streamline operations and enhance learning outcomes.
+            Join thousands of institutions using CampusOrbit to streamline operations and enhance learning outcomes.
           </p>
           <div className="flex gap-4 justify-center">
             <Link href="/dashboard">
@@ -270,7 +277,7 @@ export default function LandingPage() {
       <footer className="border-t border-border bg-card/50 mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center text-muted-foreground text-sm">
-            <p>&copy; 2024 Studybase Pro. Transforming Education with Technology.</p>
+            <p>&copy; 2026 CampusOrbit. Transforming Education with Technology.</p>
           </div>
         </div>
       </footer>
