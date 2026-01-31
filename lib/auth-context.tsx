@@ -29,12 +29,12 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined)
 
 // Demo accounts for role-switching (matches seeded backend data)
 const DEMO_ACCOUNTS: Record<UserRole, { email: string; password: string }> = {
-  admin: { email: 'admin@studybase.edu', password: 'admin123' },
-  teacher: { email: 'teacher@studybase.edu', password: 'admin123' },
-  student: { email: 'student@studybase.edu', password: 'admin123' },
-  parent: { email: 'parent@studybase.edu', password: 'admin123' },
-  finance_officer: { email: 'finance@studybase.edu', password: 'admin123' },
-  employee: { email: 'employee@studybase.edu', password: 'admin123' },
+  admin: { email: 'admin@campusorbit.edu', password: 'admin123' },
+  teacher: { email: 'teacher@campusorbit.edu', password: 'admin123' },
+  student: { email: 'student@campusorbit.edu', password: 'admin123' },
+  parent: { email: 'parent@campusorbit.edu', password: 'admin123' },
+  finance_officer: { email: 'finance@campusorbit.edu', password: 'admin123' },
+  employee: { email: 'employee@campusorbit.edu', password: 'admin123' },
 }
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -65,7 +65,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
     const autoLogin = async () => {
       try {
-        await loginAPI('admin@studybase.edu', 'admin123')
+        await loginAPI('admin@campusorbit.edu', 'admin123')
         const userData = await getCurrentUser()
         setUser(userData)
       } catch {

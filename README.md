@@ -1,10 +1,10 @@
-# Studybase Pro - Education ERP/LMS/CRM Platform
+# Campusorbit Pro - Education ERP/LMS/CRM Platform
 
 A comprehensive, integrated platform combining Enterprise Resource Planning (ERP), Learning Management System (LMS), and Customer Relationship Management (CRM) specifically designed for educational institutions.
 
 ## Platform Overview
 
-Studybase Pro unifies the entire educational ecosystem with three core pillars:
+Campusorbit Pro unifies the entire educational ecosystem with three core pillars:
 
 ### 1. Operational ERP (The "Nervous System")
 - **Financial Hub**: Fee management, payment gateways (Razorpay, PayU), KPI dashboards
@@ -245,13 +245,3 @@ NEXTAUTH_SECRET=your_secret
 - **In-App Help**: Contextual help in each module
 - **Pricing Guide**: Detailed feature comparison
 - **Admin Dashboard**: System analytics and management
-
-## License
-
-Built with v0 by Vercel. Studybase Pro demonstrates comprehensive education platform development with modern web technologies.
-
----
-
-**Version**: 1.0.0  
-**Last Updated**: November 2024  
-**Status**: Production Ready (Demo)

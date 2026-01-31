@@ -9,82 +9,89 @@ const plans = [
   {
     name: 'Base',
     icon: Shield,
-    tagline: 'Streamline Essentials',
-    description: 'Manage core functionalities, collaboration with parents, and manage student data.',
+    tagline: 'Run Your School Smoothly',
+    description: 'Everything you need to digitize daily school operations and communicate effectively with parents and students.',
+    bestFor: 'Small & budget schools starting digital adoption',
     gradient: 'from-sky-500 to-blue-600',
     lightGradient: 'from-sky-50 to-blue-50',
     accent: 'text-sky-600',
     accentBg: 'bg-sky-100',
     ring: 'ring-sky-200',
+    badge: '🟦',
+    featureLabel: 'Included Features',
     features: [
-      'Enquiry / Admission',
-      'Student Information Management',
-      'Faculty Management',
-      'Documents Management',
-      'Fee Management (Online / Offline)',
-      'Fee bank deposit Integration',
-      'Fee Payment Gateway',
-      'Session / Class / Groups',
-      'Analytics / Dashboard for Management',
-      'AI / Chat GPT for Teachers and Students',
-      'Internal feed integrated with Social Media',
-      'Messaging with push notifications',
+      'Enquiry & Admission Management',
+      'Student Information Management (SIS)',
+      'Faculty & Staff Management',
+      'Document Management',
+      'Fee Management (Online & Offline)',
+      'Bank Deposit & Fee Reconciliation',
+      'Secure Fee Payment Gateway',
+      'Class, Section & Group Management',
+      'Management Dashboard & Basic Analytics',
+      'AI Assistant for Teachers & Students',
+      'Internal School Feed (Announcements & Updates)',
+      'Messaging with Push Notifications',
       'SMS Integration',
-      'Calendar',
+      'Academic Calendar & Events',
       'Transport Management',
-      'Creatives with institution Name',
-      'Student Attendance with notifications',
+      'Custom Creatives with School Name',
+      'Student Attendance with Parent Notifications',
     ],
   },
   {
     name: 'Standard',
     icon: Sparkles,
-    tagline: 'Empower for Growth',
-    description: 'Unlock essential tools for academics and financial management, and more.',
+    tagline: 'Empower Academic & Administrative Growth',
+    description: 'Advanced tools to manage academics, assessments, transport, and internal operations more efficiently.',
+    bestFor: 'Growing schools focused on quality and control',
     gradient: 'from-blue-600 to-indigo-700',
     lightGradient: 'from-blue-50 to-indigo-50',
     accent: 'text-blue-600',
     accentBg: 'bg-blue-100',
     ring: 'ring-blue-300',
+    badge: '🟨',
     popular: true,
-    includesNote: 'Everything in Base, plus:',
+    featureLabel: 'Everything in Base, plus',
     features: [
-      'Customer SenderID',
-      'Offline Exams and Custom Report Cards',
-      'Online Exams',
-      'Courses and Lesson Planning',
-      'Timetable with Substitution',
-      'Transport GPS integration / Live tracking with parents',
-      'Library Management with barcode',
-      'Creatives with institution Logo',
-      'Teacher attendance and Leave Management',
-      'Expense Management',
-      'Inventory Management with Purchase and Sales',
-      'Unlimited Custom Reports',
+      'Custom Sender ID for SMS',
+      'Offline Exams & Custom Report Cards',
+      'Online Exams & Assessments',
+      'Courses & Lesson Planning',
+      'Smart Timetable with Teacher Substitution',
+      'Transport GPS Tracking with Parent View',
+      'Library Management (Barcode Enabled)',
+      'Branded Creatives with School Logo',
+      'Teacher Attendance & Leave Management',
+      'Expense Tracking & Budget Management',
+      'Inventory Management (Purchase & Sales)',
+      'Advanced & Unlimited Custom Reports',
     ],
   },
   {
     name: 'Premium',
     icon: Rocket,
-    tagline: 'Drive Efficiency',
-    description: 'Unleash the power of integrations, from devices & institutions, to HRMS, and beyond.',
+    tagline: 'Scale with Automation & Integrations',
+    description: 'Enterprise-grade features for large schools, chains, and institutions that demand full operational control.',
+    bestFor: 'Multi-branch schools & institutions scaling fast',
     gradient: 'from-violet-600 to-purple-700',
     lightGradient: 'from-violet-50 to-purple-50',
     accent: 'text-violet-600',
     accentBg: 'bg-violet-100',
     ring: 'ring-violet-200',
-    includesNote: 'Everything in Standard, plus:',
+    badge: '🟪',
+    featureLabel: 'Everything in Standard, plus',
     features: [
-      'Online Classes with auto attendance',
-      'Online Classes with Recording',
-      'Online Store for Students and Parents',
-      'Student Wallet',
-      'Teacher attendance biometric integration',
-      'Vendor Management',
-      'Manage Multiple Branches',
-      'Salary Management',
-      'Website Management *',
-      'Rest API for Integration',
+      'Online Classes with Auto Attendance',
+      'Recorded Online Classes',
+      'School Online Store (Books, Uniforms, Fees, etc.)',
+      'Biometric Teacher Attendance Integration',
+      'Vendor & Third-Party Management',
+      'Multi-Branch / Multi-Campus Management',
+      'Payroll & Salary Management',
+      'School Website Management',
+      'Secure REST APIs for Integrations',
+      'Priority Support & Dedicated Account Manager',
     ],
   },
 ]
@@ -104,21 +111,21 @@ const modules = [
 
 /* ── Comparison rows ── */
 const comparison = [
-  { feature: 'Student Information System', plans: [true, true, true] },
-  { feature: 'Fee Management (Online / Offline)', plans: [true, true, true] },
-  { feature: 'Payment Gateways', plans: [true, true, true] },
-  { feature: 'AI ChatGPT Assistant', plans: [true, true, true] },
+  { feature: 'Student Information System (SIS)', plans: [true, true, true] },
+  { feature: 'Fee Management (Online & Offline)', plans: [true, true, true] },
+  { feature: 'Secure Payment Gateway', plans: [true, true, true] },
+  { feature: 'AI Assistant for Teachers & Students', plans: [true, true, true] },
   { feature: 'SMS & Push Notifications', plans: [true, true, true] },
   { feature: 'Transport Management', plans: [true, true, true] },
-  { feature: 'Online Exams & Report Cards', plans: [false, true, true] },
-  { feature: 'Timetable with Substitution', plans: [false, true, true] },
-  { feature: 'GPS Live Tracking', plans: [false, true, true] },
-  { feature: 'Library & Inventory', plans: [false, true, true] },
+  { feature: 'Online Exams & Custom Report Cards', plans: [false, true, true] },
+  { feature: 'Smart Timetable with Substitution', plans: [false, true, true] },
+  { feature: 'GPS Tracking with Parent View', plans: [false, true, true] },
+  { feature: 'Library & Inventory Management', plans: [false, true, true] },
   { feature: 'Online Classes with Recording', plans: [false, false, true] },
-  { feature: 'Biometric Attendance', plans: [false, false, true] },
-  { feature: 'Multi-Branch Management', plans: [false, false, true] },
-  { feature: 'HR & Salary Management', plans: [false, false, true] },
-  { feature: 'REST API Access', plans: [false, false, true] },
+  { feature: 'Biometric Teacher Attendance', plans: [false, false, true] },
+  { feature: 'Multi-Branch / Multi-Campus', plans: [false, false, true] },
+  { feature: 'Payroll & Salary Management', plans: [false, false, true] },
+  { feature: 'REST API & Priority Support', plans: [false, false, true] },
 ]
 
 export default function PricingPage() {
@@ -148,13 +155,13 @@ export default function PricingPage() {
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center text-white">
             <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm rounded-full px-4 py-1.5 text-sm font-medium mb-6 border border-white/20">
               <Sparkles className="h-4 w-4" />
-              Flexible Plans for Every Institution
+              Smart School ERP built for Indian institutions
             </div>
             <h1 className="text-4xl sm:text-5xl font-extrabold mb-4 tracking-tight">
-              Choose Your Growth Path
+              Excellence Made <span className="text-yellow-300">Affordable</span>
             </h1>
             <p className="text-lg text-blue-100 max-w-2xl mx-auto">
-              No hidden fees. Just the right tools for your institution.
+              Flexible plans designed to fit every school&apos;s size, needs, and budget
             </p>
           </div>
           {/* wave divider */}
@@ -163,7 +170,7 @@ export default function PricingPage() {
           </div>
         </section>
 
-        {/* ═══ Plan Cards — horizontal layout with feature columns ═══ */}
+        {/* ═══ Plan Cards ═══ */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-4 pb-24">
           <div className="grid lg:grid-cols-3 gap-6">
             {plans.map((plan) => {
@@ -188,14 +195,22 @@ export default function PricingPage() {
                   )}
 
                   <div className="bg-white p-6 sm:p-8">
-                    {/* icon */}
-                    <div className={`h-14 w-14 rounded-2xl bg-gradient-to-br ${plan.gradient} flex items-center justify-center mb-5 shadow-lg`}>
-                      <Icon className="h-7 w-7 text-white" />
+                    {/* badge + icon */}
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className={`h-14 w-14 rounded-2xl bg-gradient-to-br ${plan.gradient} flex items-center justify-center shadow-lg`}>
+                        <Icon className="h-7 w-7 text-white" />
+                      </div>
+                      <div>
+                        <div className="text-xs mb-0.5">{plan.badge} {plan.name} Plan</div>
+                        <h3 className="text-xl font-extrabold">{plan.name}</h3>
+                      </div>
                     </div>
 
-                    <h3 className="text-2xl font-extrabold mb-1">{plan.name}</h3>
                     <p className={`text-sm font-semibold ${plan.accent} mb-2`}>{plan.tagline}</p>
-                    <p className="text-sm text-muted-foreground leading-relaxed mb-6">{plan.description}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed mb-3">{plan.description}</p>
+                    <p className="text-xs text-muted-foreground mb-6">
+                      <span className="font-semibold text-foreground">Best for:</span> {plan.bestFor}
+                    </p>
 
                     <Button className={`w-full bg-gradient-to-r ${plan.gradient} hover:opacity-90 text-white shadow-md border-0`} size="lg">
                       Request Demo
@@ -205,12 +220,7 @@ export default function PricingPage() {
 
                   {/* features */}
                   <div className={`bg-gradient-to-b ${plan.lightGradient} p-6 sm:p-8 border-t`}>
-                    <h4 className="font-bold text-sm mb-1">
-                      {plan.name === 'Base' ? 'All features' : `All features (${plan.name === 'Standard' ? 'Base+' : 'Standard+'})`}
-                    </h4>
-                    {plan.includesNote && (
-                      <p className={`text-xs font-medium ${plan.accent} mb-3`}>{plan.includesNote}</p>
-                    )}
+                    <h4 className="font-bold text-sm mb-3">{plan.featureLabel}</h4>
                     <ul className="space-y-2">
                       {plan.features.map((f, idx) => (
                         <li key={idx} className="flex items-start gap-2.5 text-sm">

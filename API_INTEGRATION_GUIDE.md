@@ -1,6 +1,6 @@
-# Studybase Pro - API Integration Guide
+# Campusorbit Pro - API Integration Guide
 
-This guide outlines the API integration points and ready-to-connect endpoints for Studybase Pro.
+This guide outlines the API integration points and ready-to-connect endpoints for Campusorbit Pro.
 
 ## Architecture Overview
 
@@ -229,7 +229,7 @@ sgMail.setApiKey(process.env.SENDGRID_API_KEY!)
 export async function sendFeeReminder(email: string, amount: number) {
   await sgMail.send({
     to: email,
-    from: 'noreply@studybase.edu',
+    from: 'noreply@campusorbit.edu',
     subject: 'Fee Payment Reminder',
     html: `<p>Your fee of ₹${amount} is due.</p>`,
   })
@@ -452,7 +452,7 @@ export async function POST(request: Request) {
 Create `.env.local`:
 ```env
 # Database
-DATABASE_URL=postgresql://user:password@localhost:5432/studybase
+DATABASE_URL=postgresql://user:password@localhost:5432/campusorbit
 
 # Authentication
 NEXTAUTH_URL=http://localhost:3000

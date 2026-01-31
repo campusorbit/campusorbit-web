@@ -6,12 +6,7 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'CampusOrbit - Complete Education ERP/LMS/CRM Platform',
   description: 'CampusOrbit — Comprehensive education management platform with ERP, LMS, and CRM modules',
-  generator: 'v0.app',
-  viewport: {
-    width: 'device-width',
-    initialScale: 1,
-    maximumScale: 1,
-  },
+  generator: 'campusorbit',
   icons: {
     icon: [
       {

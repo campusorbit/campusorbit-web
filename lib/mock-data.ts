@@ -1,10 +1,10 @@
-// Mock data for Studybase Pro
+// Mock data for Campusorbit Pro
 
 export const mockUsers = [
   {
     id: 'stu-1',
     name: 'Arjun Patel',
-    email: 'arjun.patel@studybase.edu',
+    email: 'arjun.patel@campusorbit.edu',
     role: 'student',
     avatar: '👨‍🎓',
     rollNo: 'CSE-2023-001',
@@ -13,7 +13,7 @@ export const mockUsers = [
   {
     id: 'stu-2',
     name: 'Priya Sharma',
-    email: 'priya.sharma@studybase.edu',
+    email: 'priya.sharma@campusorbit.edu',
     role: 'student',
     avatar: '👩‍🎓',
     rollNo: 'ECE-2023-042',
@@ -22,7 +22,7 @@ export const mockUsers = [
   {
     id: 'teach-1',
     name: 'Prof. Priya Sharma',
-    email: 'prof.priya@studybase.edu',
+    email: 'prof.priya@campusorbit.edu',
     role: 'teacher',
     avatar: '👩‍🏫',
     specialization: 'Data Structures',
@@ -31,7 +31,7 @@ export const mockUsers = [
   {
     id: 'teach-2',
     name: 'Prof. Amit Kumar',
-    email: 'prof.amit@studybase.edu',
+    email: 'prof.amit@campusorbit.edu',
     role: 'teacher',
     avatar: '👨‍🏫',
     specialization: 'Networks',
@@ -374,7 +374,7 @@ export const mockStudentProfiles = [
     id: 'prof-1',
     name: 'Arjun Patel',
     rollNo: 'CSE-2023-001',
-    email: 'arjun@studybase.edu',
+    email: 'arjun@campusorbit.edu',
     phone: '+91-9876543212',
     department: 'B.Tech CSE',
     joinDate: '2023-08-15',
@@ -390,7 +390,7 @@ export const mockTeacherProfiles = [
   {
     id: 'prof-2',
     name: 'Prof. Priya Sharma',
-    email: 'priya@studybase.edu',
+    email: 'priya@campusorbit.edu',
     phone: '+91-9876543211',
     department: 'Computer Science',
     specialization: 'Data Structures & Algorithms',
