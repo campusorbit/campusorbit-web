@@ -1,11 +1,7 @@
 import type { Metadata } from 'next'
-import { Outfit } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { AuthProvider } from '@/lib/auth-context'
 import './globals.css'
-
-const outfit = Outfit({ subsets: ['latin'] })
-
 
 export const metadata: Metadata = {
   title: 'CampusOrbit - Complete Education ERP/LMS/CRM Platform',
@@ -42,7 +38,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${outfit.className} antialiased`}>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+      </head>
+      <body className="antialiased">
         <AuthProvider>
           {children}
         </AuthProvider>
