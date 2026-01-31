@@ -142,7 +142,7 @@ export function DashboardLayout({ children, currentPage }: DashboardLayoutProps)
             </button>
             <Link href="/dashboard" className="flex items-center gap-2 font-bold text-lg">
               <Zap className="h-6 w-6 text-primary" />
-              <span>Studybase Pro</span>
+              <span>CampusOrbit</span>
             </Link>
           </div>
 

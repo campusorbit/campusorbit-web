@@ -20,7 +20,7 @@ export default function MarketplacePage() {
       <div className="p-6 sm:p-8">
         <div className="mb-8">
           <h1 className="text-3xl font-bold">Power-Ups Marketplace</h1>
-          <p className="text-muted-foreground mt-2">Extend Studybase Pro with third-party integrations</p>
+          <p className="text-muted-foreground mt-2">Extend CampusOrbit with third-party integrations</p>
         </div>
 
         {/* Featured Integrations */}
@@ -90,7 +90,7 @@ export default function MarketplacePage() {
                     </div>
                     <div className="flex items-center gap-2">
                       <div className="h-2 w-2 bg-green-500 rounded-full" />
-                      <span>Verified by Studybase</span>
+                      <span>Verified by CampusOrbit</span>
                     </div>
                   </div>
                   <Button className="w-full" variant="outline">
@@ -112,7 +112,7 @@ export default function MarketplacePage() {
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground mb-4">
-              Build and distribute your own integrations on the Studybase Pro marketplace. Reach thousands of educational institutions.
+              Build and distribute your own integrations on the CampusOrbit marketplace. Reach thousands of educational institutions.
             </p>
             <div className="grid md:grid-cols-2 gap-4 mb-6">
               <div>
