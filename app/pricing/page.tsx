@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
+import { Navbar } from '@/components/navbar'
 import { Check, GraduationCap, ArrowRight, Sparkles, Shield, Rocket } from 'lucide-react'
 
 /* ── Plan data ── */
@@ -131,21 +132,7 @@ const comparison = [
 export default function PricingPage() {
   return (
     <div className="min-h-screen bg-white">
-      {/* ═══ Nav ═══ */}
-      <header className="sticky top-0 z-40 border-b border-border bg-white/80 backdrop-blur-sm">
-        <div className="max-w-7xl mx-auto flex h-16 items-center justify-between px-6">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="h-9 w-9 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center">
-              <GraduationCap className="h-5 w-5 text-white" />
-            </div>
-            <span className="font-bold text-lg">CampusOrbit</span>
-          </Link>
-          <div className="flex items-center gap-3">
-            <Link href="/dashboard"><Button variant="outline" size="sm">Dashboard</Button></Link>
-            <Link href="/"><Button size="sm">Home</Button></Link>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       <main>
         {/* ═══ Hero ═══ */}
